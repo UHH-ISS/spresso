@@ -1,0 +1,13 @@
+{
+  "name": "spresso_idp",
+  "version": "1.0.0",
+  "description": "SPRESSO IdP",
+  "author": "First Last <first.last@example.com>",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "cookie": "0.3.1"
+  }
+}

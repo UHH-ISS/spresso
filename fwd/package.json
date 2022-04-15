@@ -1,0 +1,10 @@
+{
+  "name": "spresso_fwd",
+  "version": "1.0.0",
+  "description": "SPRESSO FWD",
+  "author": "First Last <first.last@example.com>",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
