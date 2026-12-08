@@ -1,0 +1,12 @@
+{
+  "name": "spresso-local-sso-benchmark",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local-only benchmark for the original SPRESSO SSO operations",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cookie": "0.3.1"
+  }
+}
